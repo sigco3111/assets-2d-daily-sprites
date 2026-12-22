@@ -1,2 +1,13 @@
-# assets-2d-daily-sprites
-일일 스프라이트 시리즈의 8방향 2D 캐릭터 팩 (128px·64px)
+# 일일 스프라이트 에셋
+
+캐릭터당 한 ZIP에 **128px 기본판**과 **64px 게임용**을 담았습니다. 두 해상도 모두 8방향과 10개 동작을 지원합니다. 각 해상도의 `sprites.json`에 방향 순서, 프레임 수, 피벗과 타이밍이 있습니다.
+
+| 캐릭터 | 미리보기 | ZIP (128px + 64px) |
+| --- | --- | --- |
+| 은빛 기사 | [PNG](daily-sprite-silver-knight-preview.png) | [다운로드](daily-sprite-silver-knight-128-64.zip) |
+| 마법사 | [PNG](daily-sprite-wizard-preview.png) | [다운로드](daily-sprite-wizard-128-64.zip) |
+| 모험가 | [PNG](daily-sprite-adventurer-preview.png) | [다운로드](daily-sprite-adventurer-128-64.zip) |
+
+각 ZIP의 `CREDITS.txt`와 `LICENSE-SOURCE.txt`에 출처와 라이선스를 표시합니다. 원본 3D 모델은 포함하지 않습니다.
+
+[에셋 포털](https://sigco3111.github.io/game-asset-catalog/) · [직접 조작 데모](https://sigco3111.github.io/daily-sprite-demo/)
