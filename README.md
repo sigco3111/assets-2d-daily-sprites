@@ -14,6 +14,7 @@
 | 납골당 해골 | [PNG](daily-sprite-ossuary-skeleton-preview.png) | [다운로드](daily-sprite-ossuary-skeleton-128-64.zip) |
 | 신사 수호자 | [PNG](daily-sprite-shrine-guardian-preview.png) | [다운로드](daily-sprite-shrine-guardian-128-64.zip) |
 | 호박 주술사 | [PNG](daily-sprite-pumpkin-hexer-preview.png) | [다운로드](daily-sprite-pumpkin-hexer-128-64.zip) |
+| 네온 무용수 | [PNG](daily-sprite-neon-performer-preview.png) | [다운로드](daily-sprite-neon-performer-128-64.zip) |
 
 각 ZIP의 `CREDITS.txt`와 `LICENSE-SOURCE.txt`에 출처와 라이선스를 표시합니다. 원본 3D 모델은 포함하지 않습니다.
 
