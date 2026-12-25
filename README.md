@@ -20,6 +20,7 @@
 | 달빛 토끼 | [PNG](daily-sprite-moon-rabbit-preview.png) | [다운로드](daily-sprite-moon-rabbit-128-64.zip) |
 | 목장 소 | [PNG](daily-sprite-pasture-cow-preview.png) | [다운로드](daily-sprite-pasture-cow-128-64.zip) |
 | 매 정찰병 | [PNG](daily-sprite-falcon-scout-preview.png) | [다운로드](daily-sprite-falcon-scout-128-64.zip) |
+| 달빛 소녀 | [PNG](daily-sprite-moon-girl-preview.png) | [다운로드](daily-sprite-moon-girl-128-64.zip) |
 
 각 ZIP의 `CREDITS.txt`와 `LICENSE-SOURCE.txt`에 출처와 라이선스를 표시합니다. 원본 3D 모델은 포함하지 않습니다.
 
