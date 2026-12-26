@@ -24,6 +24,7 @@
 | 암초 상어 | [PNG](daily-sprite-reef-shark-preview.png) | [다운로드](daily-sprite-reef-shark-128-64.zip) |
 | 나방 고양이 | [PNG](daily-sprite-mothcat-messenger-preview.png) | [다운로드](daily-sprite-mothcat-messenger-128-64.zip) |
 | 호랑이 격투가 | [PNG](daily-sprite-tiger-brawler-preview.png) | [다운로드](daily-sprite-tiger-brawler-128-64.zip) |
+| 빙하 예티 | [PNG](daily-sprite-glacier-yeti-preview.png) | [다운로드](daily-sprite-glacier-yeti-128-64.zip) |
 
 각 ZIP의 `CREDITS.txt`와 `LICENSE-SOURCE.txt`에 출처와 라이선스를 표시합니다. 원본 3D 모델은 포함하지 않습니다.
 
