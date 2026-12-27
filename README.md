@@ -37,6 +37,7 @@
 | 만두 무사 | [PNG](daily-sprite-dumpling-guard-preview.png) | [다운로드](daily-sprite-dumpling-guard-128-64.zip) |
 | 불눈 등대지기 | [PNG](daily-sprite-beacon-tender-preview.png) | [다운로드](daily-sprite-beacon-tender-128-64.zip) |
 | 초밥 장인 | [PNG](daily-sprite-sushi-cutler-preview.png) | [다운로드](daily-sprite-sushi-cutler-128-64.zip) |
+| 볼트 조립공 | [PNG](daily-sprite-bolt-assembler-preview.png) | [다운로드](daily-sprite-bolt-assembler-128-64.zip) |
 
 각 ZIP의 `CREDITS.txt`와 `LICENSE-SOURCE.txt`에 출처와 라이선스를 표시합니다. 원본 3D 모델은 포함하지 않습니다.
 
