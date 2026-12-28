@@ -50,6 +50,7 @@
 | 축제 전나무 | [PNG](daily-sprite-festival-fir-preview.png) | [다운로드](daily-sprite-festival-fir-128-64.zip) |
 | 모래시계지기 | [PNG](daily-sprite-hourglass-keeper-preview.png) | [다운로드](daily-sprite-hourglass-keeper-128-64.zip) |
 | 봉합 거구 | [PNG](daily-sprite-stitched-colossus-preview.png) | [다운로드](daily-sprite-stitched-colossus-128-64.zip) |
+| 푸른 정령 | [PNG](daily-sprite-blue-sprite-preview.png) | [다운로드](daily-sprite-blue-sprite-128-64.zip) |
 
 각 ZIP의 `CREDITS.txt`와 `LICENSE-SOURCE.txt`에 출처와 라이선스를 표시합니다. 원본 3D 모델은 포함하지 않습니다.
 
