@@ -53,6 +53,7 @@
 | 푸른 정령 | [PNG](daily-sprite-blue-sprite-preview.png) | [다운로드](daily-sprite-blue-sprite-128-64.zip) |
 | 냉장 창고지기 | [PNG](daily-sprite-coldstore-loader-preview.png) | [다운로드](daily-sprite-coldstore-loader-128-64.zip) |
 | 염소 망령 | [PNG](daily-sprite-goat-wraith-preview.png) | [다운로드](daily-sprite-goat-wraith-128-64.zip) |
+| 민트 세공사 | [PNG](daily-sprite-mint-tinkerer-preview.png) | [다운로드](daily-sprite-mint-tinkerer-128-64.zip) |
 
 각 ZIP의 `CREDITS.txt`와 `LICENSE-SOURCE.txt`에 출처와 라이선스를 표시합니다. 원본 3D 모델은 포함하지 않습니다.
 
