@@ -56,6 +56,7 @@
 | 민트 세공사 | [PNG](daily-sprite-mint-tinkerer-preview.png) | [다운로드](daily-sprite-mint-tinkerer-128-64.zip) |
 | 해바라기 안내원 | [PNG](daily-sprite-sunflower-guide-preview.png) | [다운로드](daily-sprite-sunflower-guide-128-64.zip) |
 | 우편 분류원 | [PNG](daily-sprite-letter-sorter-preview.png) | [다운로드](daily-sprite-letter-sorter-128-64.zip) |
+| 소금 상인 | [PNG](daily-sprite-salt-merchant-preview.png) | [다운로드](daily-sprite-salt-merchant-128-64.zip) |
 
 각 ZIP의 `CREDITS.txt`와 `LICENSE-SOURCE.txt`에 출처와 라이선스를 표시합니다. 원본 3D 모델은 포함하지 않습니다.
 
