@@ -79,6 +79,7 @@
 | 여성 해적 | [PNG](daily-sprite-deck-navigator-preview.png) | [다운로드](daily-sprite-deck-navigator-128-64.zip) |
 | 젊은 의사 | [PNG](daily-sprite-field-doctor-preview.png) | [다운로드](daily-sprite-field-doctor-128-64.zip) |
 | 황금 기사 | [PNG](daily-sprite-gold-knight-preview.png) | [다운로드](daily-sprite-gold-knight-128-64.zip) |
+| 방패 처녀 | [PNG](daily-sprite-shield-maiden-preview.png) | [다운로드](daily-sprite-shield-maiden-128-64.zip) |
 
 각 ZIP의 `CREDITS.txt`와 `LICENSE-SOURCE.txt`에 출처와 라이선스를 표시합니다. 원본 3D 모델은 포함하지 않습니다.
 
