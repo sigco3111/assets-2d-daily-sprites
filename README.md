@@ -90,6 +90,7 @@
 | 눈 성직자 | [PNG](daily-sprite-eye-cleric-preview.png) | [다운로드](daily-sprite-eye-cleric-128-64.zip) |
 | 두꼬리 상인 | [PNG](daily-sprite-two-tail-trader-preview.png) | [다운로드](daily-sprite-two-tail-trader-128-64.zip) |
 | 황야 늑대인간 | [PNG](daily-sprite-moor-wolf-preview.png) | [다운로드](daily-sprite-moor-wolf-128-64.zip) |
+| 가면 중개인 | [PNG](daily-sprite-masked-broker-preview.png) | [다운로드](daily-sprite-masked-broker-128-64.zip) |
 
 각 ZIP의 `CREDITS.txt`와 `LICENSE-SOURCE.txt`에 출처와 라이선스를 표시합니다. 원본 3D 모델은 포함하지 않습니다.
 
