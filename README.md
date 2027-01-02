@@ -93,6 +93,7 @@
 | 가면 중개인 | [PNG](daily-sprite-masked-broker-preview.png) | [다운로드](daily-sprite-masked-broker-128-64.zip) |
 | 야행 백작 | [PNG](daily-sprite-night-count-preview.png) | [다운로드](daily-sprite-night-count-128-64.zip) |
 | 여관 주인 | [PNG](daily-sprite-tavern-keeper-preview.png) | [다운로드](daily-sprite-tavern-keeper-128-64.zip) |
+| 들개 정찰병 | [PNG](daily-sprite-stray-hound-preview.png) | [다운로드](daily-sprite-stray-hound-128-64.zip) |
 
 각 ZIP의 `CREDITS.txt`와 `LICENSE-SOURCE.txt`에 출처와 라이선스를 표시합니다. 원본 3D 모델은 포함하지 않습니다.
 
