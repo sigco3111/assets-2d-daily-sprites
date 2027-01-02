@@ -98,6 +98,7 @@
 | 어린 숫양 | [PNG](daily-sprite-pasture-ram-preview.png) | [다운로드](daily-sprite-pasture-ram-128-64.zip) |
 | 덤불 정령 | [PNG](daily-sprite-hedge-spirit-preview.png) | [다운로드](daily-sprite-hedge-spirit-128-64.zip) |
 | 동전 왕 | [PNG](daily-sprite-coin-king-preview.png) | [다운로드](daily-sprite-coin-king-128-64.zip) |
+| 저주받은 인형 | [PNG](daily-sprite-cursed-doll-preview.png) | [다운로드](daily-sprite-cursed-doll-128-64.zip) |
 
 각 ZIP의 `CREDITS.txt`와 `LICENSE-SOURCE.txt`에 출처와 라이선스를 표시합니다. 원본 3D 모델은 포함하지 않습니다.
 
